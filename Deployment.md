@@ -67,7 +67,12 @@ Type: Hyperlink
 
 ***
 
-5. Import the 'Translate Page' flow (**TranslatePageFlow.zip)** into your Power Automate environment and connect the data connections.
+7.Obtain the ID for your SharePoint site, you will have done this earlier to grant sites.selected permissions but an easy way to do this is to navigate to the SharePoint site and add '/_api/site/id' to the address bar and hit enter. You will see the site ID in the XML. 
+8.Obtain the ID for your 'Site Pages' library – navigate to 'Site Contents', select the ellipsis next to the Site Pages library and click Settings. In the address bar, copy the GUID after the = symbol.
+5. Import the solution file (**SPOTranslation_1_0_0_0.zip)** into your Power Automate environment and connect the data connections.
+6. When prompted fill out the values for the environment variables using the data you copied earlier.
+
+
 6. Edit the above flow.
 7. Obtain the ID for your 'Site Pages' library – navigate to 'Site Contents', select the ellipsis next to the Site Pages library and click Settings. In the address bar, copy the GUID after the = symbol.
 8. Update the 'For a selected file' trigger and to point to your SharePoint site and paste the GUID you copied above into the 'Library Name' field.
