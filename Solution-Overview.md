@@ -77,5 +77,18 @@ Link to the current flow run for the page translation.
 
 ## Translate Page Flow
 
-This flow is triggered manually by the user/editor in the 'Site Pages' library. It uses the 'For a selected file' trigger. The user selects the page to be translated and runs it through **Automate > Translate Page**.
+This flow is triggered manually by the user/editor in the 'Site Pages' library. It uses the 'For a selected file' trigger. The user selects the page to be translated and executes the flow through **Automate > Translate Page**.
+
+This flow does the following:
+
+1. Gets the list item ID of the page.
+2. Creates an item in the **'Page Translation Processing** list.
+
+## Translate Page Content Flow
+
+This flow is triggered when an item is created in the above list and carries out the translation.
+
+At a high level this flow does the following:
+
+
 
