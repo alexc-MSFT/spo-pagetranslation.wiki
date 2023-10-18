@@ -1,6 +1,6 @@
 # Deploying the solution
 
-**These deployment steps are high level and assume a proficient level of knowledge of SharePoint Online, Power Automate and Entra ID.**
+**Note - These deployment steps are high level and assume a proficient level of knowledge of SharePoint Online, Power Automate and Entra ID.**
 
 ## Prerequisites
 
