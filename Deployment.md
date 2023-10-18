@@ -21,3 +21,65 @@ Before you deploy the solution, you need to have the following prerequisites set
 * Access to the SharePoint site - The user account you will deploy and run the flows under will need contribute access to the SharePoint site.
 
 ## Deployment steps
+
+1. Download the [latest release](https://github.com/alexc-msft/spo-pagetranslation/releases/tag/Latest).
+2. Create a SharePoint list named 'PageTranslationProcessing' in your SharePoint site, please **do not** use any spaces when creating the list.
+3. Rename the list to read 'Page Translation Processing'.
+4. Add the following columns to the list:
+
+***
+
+
+Internal name: PageItemID
+
+Display name: PageItemID
+
+Type: Number
+
+
+***
+
+
+Internal name: TranslationStatus
+
+Display name: Translation Status
+
+Type: Choice
+
+Choice values: 'Translated', 'Translating' (Default should be 'Translating')
+
+
+***
+
+Internal name: PageLanguage
+
+Display name: Page Language
+
+Type: Single line of text
+
+***
+
+Internal name: FlowRunURL
+
+Display name: Flow Run URL
+
+Type: Hyperlink
+
+***
+
+5. Import the 'Translate Page' flow (**TranslatePageFlow.zip)** into your Power Automate environment and connect the data connections.
+6. Edit the above flow.
+7. Obtain the ID for your 'Site Pages' library – navigate to 'Site Contents', select the ellipsis next to the Site Pages library and click Settings. In the address bar, copy the GUID after the = symbol.
+8. Update the 'For a selected file' trigger and to point to your SharePoint site and paste the GUID you copied above into the 'Library Name' field.
+9. Save and turn on the flow.
+10. Import the 'Translate Page Content' flow (**TranslatePageContentFlow.zip)** into your Power Automate environment and connect the data connections.
+11. Edit the above flow.
+12. Update the 'When an item is created' trigger to point at your SharePoint site and choose the 'Page Translation Processing' list. 
+13. Update the following variables as per your configuration:
+
+SiteURL: Your SharePoint site URL
+ClientId - Enter the Client ID for the Entra ID app registration you created as part of the pre-requisites.
+ClientSecret - Secret for the app registration
+
+14. Save and turn on the flow.
+15. The solution is now deployed and ready for use. 
