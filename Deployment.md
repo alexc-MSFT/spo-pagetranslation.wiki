@@ -20,6 +20,8 @@ Before you deploy the solution, you need to have the following prerequisites set
 
 * Access to the SharePoint site - The user account you will deploy and run the flows under will need contribute access to the SharePoint site.
 
+* Dataverse database created in your 'default' environment.
+
 ## Deployment steps
 
 1. Download the [latest release](https://github.com/alexc-msft/spo-pagetranslation/releases/tag/Latest).
@@ -67,24 +69,14 @@ Type: Hyperlink
 
 ***
 
-7.Obtain the ID for your SharePoint site, you will have done this earlier to grant sites.selected permissions but an easy way to do this is to navigate to the SharePoint site and add '/_api/site/id' to the address bar and hit enter. You will see the site ID in the XML. 
-8.Obtain the ID for your 'Site Pages' library – navigate to 'Site Contents', select the ellipsis next to the Site Pages library and click Settings. In the address bar, copy the GUID after the = symbol.
-5. Import the solution file (**SPOTranslation_1_0_0_0.zip)** into your Power Automate environment and connect the data connections.
-6. When prompted fill out the values for the environment variables using the data you copied earlier.
+5. Obtain the ID for your SharePoint site, you will have done this earlier to grant sites.selected permissions but an easy way to do this is to navigate to the SharePoint site and add '/_api/site/id' to the address bar and hit enter. You will see the site ID in the XML. 
+6. Obtain the ID for your 'Site Pages' library – navigate to 'Site Contents', select the ellipsis next to the Site Pages library and click Settings. In the address bar, copy the GUID after the = symbol.
+7. Import the solution file (**SPOTranslation_1_0_0_0.zip)** into your Power Automate environment and connect the data connections.
+8. When prompted fill out the values for the environment variables using the data you copied earlier.
 
 
-6. Edit the above flow.
-7. Obtain the ID for your 'Site Pages' library – navigate to 'Site Contents', select the ellipsis next to the Site Pages library and click Settings. In the address bar, copy the GUID after the = symbol.
-8. Update the 'For a selected file' trigger and to point to your SharePoint site and paste the GUID you copied above into the 'Library Name' field.
-9. Save and turn on the flow.
-10. Import the 'Translate Page Content' flow (**TranslatePageContentFlow.zip)** into your Power Automate environment and connect the data connections.
-11. Edit the above flow.
-12. Update the 'When an item is created' trigger to point at your SharePoint site and choose the 'Page Translation Processing' list. 
-13. Update the following variables as per your configuration:
 
-SiteURL: Your SharePoint site URL
-ClientId - Enter the Client ID for the Entra ID app registration you created as part of the pre-requisites.
-ClientSecret - Secret for the app registration
 
-14. Save and turn on the flow.
+
+
 15. The solution is now deployed and ready for use. 
