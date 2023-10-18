@@ -15,9 +15,31 @@ The solution consists of the following components:
 The main flow uses the following connectors:
 - SharePoint
 - Microsoft Translator V2
-- HTTP (Premium connector – hence the requirement for a premium license stated above)
+- HTTP (Premium connector – hence the requirement for a premium license)
 - Microsoft Teams
 - Office 365 Outlook
+
+If you wish to use this functionality on multiple SPO sites, you will need to deploy/create multiple copies of these flows.
+
+## Microsoft Translator Costs
+
+Costs to use the Microsoft Translator V2 connector can be found here - [Microsoft Translator V2 - Connectors | Microsoft Learn](https://learn.microsoft.com/en-us/connectors/translatorv2/#translate-text).
+
+It is free to use up to a certain number of characters (55,000 per day)/requests (100 per minute), after this it is recommended to create a translator service in Azure and specify a subscription key to avoid hitting these limits - [Microsoft Translator V2 - Connectors | Microsoft Learn](https://learn.microsoft.com/en-us/connectors/translatorv2/#translate-text).
+
+## How the solution works
+
+At a high level the solution works as follows:
+
+Once a page has been created and populated with content, the out of the box translations functionality is used to create a copy in the desired language. 
+
+A user then manually executes the **'Translate Page'** flow through the Site Pages library. This flow creates an item in the **'Page Translation Processing'** list which in turn causes the **'Translate Page Content'** flow to run. 
+
+This flow uses a combination of the Microsoft Graph API **'Web Part'** endpoints (**currently in beta**) and the SharePoint REST endpoints to retrieve metadata and content for the page. This content, including the page title is fed into the **'Translate text'** action and the resulting output is updated in the page itself using the Graph API. The language to translate to is obtained from the metadata of the page (there is a specific property that stores the language). 
+
+On completion of the translation, an adaptive card is sent in Teams to the user who created/authored the page.
+
+## Page Translation Processing list
 
 
 
