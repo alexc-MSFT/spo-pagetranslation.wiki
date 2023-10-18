@@ -41,5 +41,41 @@ On completion of the translation, an adaptive card is sent in Teams to the user 
 
 ## Page Translation Processing list
 
+This list stores the pages to be translated, the **'Translate Page Content' ** flow triggers from this list. The following columns are used:
 
+### PageItemID
+
+Column Type: Number
+
+Internal Name: PageItemID
+
+The list item ID of the SharePoint page from the Site Pages library.
+
+### Translation Status
+
+Column Type: Choice
+
+Internal Name: TranslationStatus
+
+The status of the translation (Translating, Translated).
+
+### PageLanguage
+
+Column Type: Single line of text
+
+Internal Name: PageLanguage
+
+The language (culture) of the page e.g. fr-fr.
+
+### Flow Run URL
+
+Column Type: Hyperlink
+
+Internal Name: FlowRunURL
+
+Link to the current flow run for the page translation. 
+
+## Translate Page Flow
+
+This flow is triggered manually by the user/editor in the 'Site Pages' library. It uses the 'For a selected file' trigger. The user selects the page to be translated and runs it through **Automate > Translate Page**.
 
