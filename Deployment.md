@@ -71,6 +71,7 @@ Type: Hyperlink
 
 5. Obtain the ID for your SharePoint site, you will have done this earlier to grant sites.selected permissions but an easy way to do this is to navigate to the SharePoint site and add '/_api/site/id' to the address bar and hit enter. You will see the site ID in the XML. 
 6. Obtain the ID for your 'Site Pages' library – navigate to 'Site Contents', select the ellipsis next to the Site Pages library and click Settings. In the address bar, copy the GUID after the = symbol.
+7. Navigate to the Power Automate maker portal.
 7. Import the solution file (**SPOTranslation_1_0_0_0.zip)** into your Power Automate environment and connect the data connections.
 8. When prompted fill out the values for the environment variables using the data you copied earlier.
 
