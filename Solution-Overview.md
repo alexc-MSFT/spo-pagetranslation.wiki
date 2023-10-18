@@ -90,5 +90,16 @@ This flow is triggered when an item is created in the above list and carries out
 
 At a high level this flow does the following:
 
-
+1. Updates item in the above list to **'Translating'** and adds populates **'PageLanguage'** and **'Flow Run URL'** columns.
+2. Retrieves the short code for the language to translate to by filtering an array of languages (stored in the flow).
+3. Retrieves the page using the Graph API (microsoft.graph.sitePage).
+4. Translates the page title.
+5. Retrieves the web parts using the Graph API (microsoft.graph.sitePage/webparts).
+6. Loops through all text web parts and translates content.
+7. Loops through all standard web parts and translates web part titles.
+8. Updates the page title using the Graph API.
+9. Updates the page web parts using the Graph API.
+10. Updates the status of the list item in the list to **'Translated'**.
+11. Publishes the page. 
+12. Sends an adaptive card to the author of the page (Created by) in Microsoft Teams to inform them that translation was successful (includes a link to the translated page).  
 
