@@ -12,7 +12,7 @@ The solution consists of the following components:
 
 The above flows are packaged into a single solution package which uses Environment Variables and Connection References. 
 
-** The solution MUST be imported and used in the 'default' environment due to a limitation with the 'For a selected file' trigger.**
+**The solution MUST be imported and used in the 'default' environment due to a limitation with the 'For a selected file' trigger. A database must be provisioned in the environment.**
 
 ## Connectors
 
