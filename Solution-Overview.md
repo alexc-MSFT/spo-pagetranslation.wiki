@@ -10,6 +10,8 @@ The solution consists of the following components:
 * Translate Page (Starts the page translation process > adds an item to the list above).
 * Translate Page Content (Runs when an item is added to the list above and carries out the translation).
 
+The above flows are packaged up into a single solution package which uses Environment Variables and Connection References and will therefore need an Environment with a dataverse database provisioned in order to import. 
+
 ## Connectors
 
 The main flow uses the following connectors:
