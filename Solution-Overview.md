@@ -10,9 +10,11 @@ The solution consists of the following components:
 * Translate Page (Starts the page translation process > adds an item to the list above).
 * Translate Page Content (Runs when an item is added to the list above and carries out the translation).
 
-The above flows are packaged into a single solution package which uses Environment Variables and Connection References. 
+The 'Translate Page Content' flow is packaged into a Power Platform solution which uses Environment Variables and Connection References.
 
-**The solution MUST be imported and used in the 'default' environment due to a limitation with the 'For a selected file' trigger. A database must be provisioned in the environment.**
+The 'Translate Page' flow is provided as an individual flow package (legacy) due to a potential bug with the 'for a selected file' trigger. 
+
+**The solution and flow zip package MUST be imported and used in the 'default' environment as the 'for a selected file' trigger only works with flows in the default environment. A database must be provisioned in the environment.**
 
 ## Connectors
 
