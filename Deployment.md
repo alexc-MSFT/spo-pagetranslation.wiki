@@ -72,15 +72,19 @@ Type: Hyperlink
 5. Obtain the ID for your SharePoint site, you will have done this earlier to grant sites.selected permissions but an easy way to do this is to navigate to the SharePoint site and add '/_api/site/id' to the address bar and hit enter. You will see the site ID in the XML. 
 6. Obtain the ID for your 'Site Pages' library – navigate to 'Site Contents', select the ellipsis next to the Site Pages library and click Settings. In the address bar, copy the GUID after the = symbol.
 7. Navigate to the Power Automate maker portal.
-7. Import the solution file (**SPOTranslation_1_0_0_0.zip)** into your Power Automate environment and connect the data connections.
-8. When prompted fill out the values for the environment variables using the data you copied earlier.
-9. Import the 'Translate Page' flow (**TranslatePageFlow.zip**) and connect the data connections.
-10. Edit the above flow and update the 'For a selected file' trigger with the URL to your SharePoint site. Enter the ID of the 'Site Pages' library into the 'Library Name' field (you must use the ID not the list name).
-11. Update the 'Site URL' to the URL of your SharePoint site.
-12. Save the flow.
-13. Turn on the flow. 
-14. Add the 'Site Pages' library as a 'run only user', this ensures users are able to run the flow from the 'Site Pages' library.
+8. Import the solution file (**SPOTranslation_1_0_0_0.zip)** into your Power Automate environment and connect the data connections.
+9. When prompted fill out the values for the environment variables using the data you copied earlier.
+
+![image](https://github.com/alexc-MSFT/spo-pagetranslation/assets/12395485/f499f625-6f0e-48e9-9197-4d33b50e4fc4)
+
+10. When the solution has been imported, you will now need to import the 'Translate Page' flow.
+11. Click 'My flows' and import the 'Translate Page' flow (**TranslatePageFlow.zip**) and connect the data connections.
+12. Edit the above flow and update the 'For a selected file' trigger with the URL to your SharePoint site. Enter the ID of the 'Site Pages' library into the 'Library Name' field (**you must use the ID not the list name**).
+13. Update the 'Site URL' to the URL of your SharePoint site.
+14. Save the flow.
+15. Turn on the flow. 
+16. Add the 'Site Pages' library as a 'run only user', this ensures users can run the flow from the 'Site Pages' library.
 
 ![Adding site pages as a run only user](https://github.com/alexc-MSFT/spo-pagetranslation/assets/12395485/f2a8723d-8c5b-4b51-baef-04a9eb10bb97)
 
-15. The solution is now deployed and ready for use. 
+17. The solution is now deployed and ready for use. 
