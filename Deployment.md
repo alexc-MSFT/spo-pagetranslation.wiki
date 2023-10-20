@@ -74,6 +74,12 @@ Type: Hyperlink
 7. Navigate to the Power Automate maker portal.
 7. Import the solution file (**SPOTranslation_1_0_0_0.zip)** into your Power Automate environment and connect the data connections.
 8. When prompted fill out the values for the environment variables using the data you copied earlier.
+9. Import the 'Translate Page' flow (**TranslatePageFlow.zip**) and connect the data connections.
+10. Edit the above flow and update the 'For a selected file' trigger with the URL to your SharePoint site. Enter the ID of the 'Site Pages' library into the 'Library Name' field (you must use the ID not the list name).
+11. Update the 'Site URL' to the URL of your SharePoint site.
+12. Save the flow.
+13. Turn on the flow. 
+14. 
 
 
 
