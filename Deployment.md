@@ -24,7 +24,7 @@ Before you deploy the solution, you need to have the following prerequisites set
 
 ## Deployment steps
 
-1. Download the [latest release](https://github.com/alexc-msft/spo-pagetranslation/releases/tag/Latest).
+1. Download and unzip the [latest release](https://github.com/alexc-msft/spo-pagetranslation/releases/tag/Latest).
 2. Create a SharePoint list named 'PageTranslationProcessing' in your SharePoint site, please **do not** use any spaces when creating the list.
 3. Rename the list to read 'Page Translation Processing'.
 4. Add the following columns to the list:
