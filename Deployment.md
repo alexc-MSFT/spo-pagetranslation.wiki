@@ -80,4 +80,7 @@ Type: Hyperlink
 12. Save the flow.
 13. Turn on the flow. 
 14. Add the 'Site Pages' library as a 'run only user', this ensures users are able to run the flow from the 'Site Pages' library.
+
+![Adding site pages as a run only user](https://github.com/alexc-MSFT/spo-pagetranslation/assets/12395485/f2a8723d-8c5b-4b51-baef-04a9eb10bb97)
+
 15. The solution is now deployed and ready for use. 
