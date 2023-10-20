@@ -75,7 +75,7 @@ Type: Hyperlink
 8. Import the solution file (**SPOTranslation_1_0_0_0.zip)** into your Power Automate environment and connect the data connections.
 9. When prompted fill out the values for the environment variables using the data you copied earlier.
 
-![image](https://github.com/alexc-MSFT/spo-pagetranslation/assets/12395485/f499f625-6f0e-48e9-9197-4d33b50e4fc4)
+![Connection references and environment variables](https://github.com/alexc-MSFT/spo-pagetranslation/assets/12395485/f499f625-6f0e-48e9-9197-4d33b50e4fc4)
 
 10. When the solution has been imported, you will now need to import the 'Translate Page' flow.
 11. Click 'My flows' and import the 'Translate Page' flow (**TranslatePageFlow.zip**) and connect the data connections.
