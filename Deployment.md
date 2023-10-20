@@ -79,11 +79,5 @@ Type: Hyperlink
 11. Update the 'Site URL' to the URL of your SharePoint site.
 12. Save the flow.
 13. Turn on the flow. 
-14. 
-
-
-
-
-
-
+14. Add the 'Site Pages' library as a 'run only user', this ensures users are able to run the flow from the 'Site Pages' library.
 15. The solution is now deployed and ready for use. 
